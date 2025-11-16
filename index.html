@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Centered Button with Hover Effects</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+        background-size: 400% 400%;
+      }
+
+      /* @keyframes gradientShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      } */
+
+      /* .container {
+        text-align: center;
+        padding: 40px;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        max-width: 500px;
+        width: 100%;
+      }
+
+      h1 {
+        color: white;
+        margin-bottom: 30px;
+        font-size: 2.5rem;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      } */
+
+      .button-container {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+      }
+
+      .hover-button {
+        background: linear-gradient(45deg, #4a6fa5, #3a5a80);
+        color: white;
+        padding: 18px 40px;
+        border: none;
+        border-radius: 50px;
+        cursor: pointer;
+        font-size: 1.2rem;
+        font-weight: bold;
+        letter-spacing: 1px;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+        width: 100%;
+        max-width: 280px;
+        text-transform: uppercase;
+      }
+
+      .hover-button::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.2),
+          transparent
+        );
+        transition: left 0.7s ease;
+        z-index: -1;
+      }
+
+      .hover-button:hover {
+        transform: translateY(-8px) scale(1.05);
+        box-shadow: 0 15px 30px rgba(74, 111, 165, 0.5);
+        background: linear-gradient(45deg, #3a5a80, #2a4a70);
+        letter-spacing: 2px;
+      }
+
+      .hover-button:hover::before {
+        left: 100%;
+      }
+
+      .hover-button:active {
+        transform: translateY(-2px) scale(1.02);
+        box-shadow: 0 5px 15px rgba(74, 111, 165, 0.4);
+      }
+
+      .button-variation {
+        background: linear-gradient(45deg, #fd746c, #ff9068);
+      }
+
+      .button-variation:hover {
+        background: linear-gradient(45deg, #e5655e, #e58260);
+        box-shadow: 0 15px 30px rgba(253, 116, 108, 0.5);
+      }
+/* 
+      .button-variation-2 {
+        background: linear-gradient(45deg, #6a11cb, #2575fc);
+      }
+
+      .button-variation-2:hover {
+        background: linear-gradient(45deg, #5f0fb7, #1f68e0);
+        box-shadow: 0 15px 30px rgba(106, 17, 203, 0.5);
+      }
+
+      .instructions {
+        color: white;
+        margin-top: 30px;
+        font-size: 1rem;
+        line-height: 1.6;
+        background: rgba(0, 0, 0, 0.2);
+        padding: 15px;
+        border-radius: 10px;
+        max-width: 400px;
+      }
+/*  */
+      /* @media (max-width: 600px) {
+        .container {
+          padding: 30px 20px;
+        }
+
+        h1 {
+          font-size: 2rem;
+        }
+
+        .hover-button {
+          padding: 16px 30px;
+          font-size: 1.1rem;
+        }
+      }  */
+    </style>
+  </head>
+  <body>
+    <!-- <div class="container"> -->
+      <!-- <h1>Centered Button Effects</h1> -->
+
+      <div class="button-container">
+        <button class="hover-button">Hover Over Me</button>
+        <!-- <button class="hover-button button-variation">Color Variation</button>
+        <button class="hover-button button-variation-2">Another Style</button> -->
+      </div>
+
+    <!-- </div> -->
+  </body> 
+</html>
